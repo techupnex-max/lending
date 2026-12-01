@@ -79,7 +79,7 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 40;
+  z-index: 100;
   color: #fff;
   transition: background-color 0.35s var(--ease-smooth), backdrop-filter 0.35s var(--ease-smooth), border-color 0.35s;
 }
@@ -1406,10 +1406,7 @@ footer {
   right: 24px;
   bottom: 24px;
   z-index: 90;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 14px;
+  pointer-events: none;
 }
 
 .ai-fab {
@@ -1428,6 +1425,7 @@ footer {
   font-weight: 800;
   letter-spacing: 0.06em;
   cursor: pointer;
+  pointer-events: auto;
   box-shadow: var(--neon-ai-glow-sm), inset 0 0 16px rgba(0, 255, 170, 0.16);
   transition: transform 0.35s var(--ease-expo), box-shadow 0.35s, background-color 0.25s;
 }
@@ -1459,6 +1457,9 @@ footer {
 }
 
 .ai-chat-panel {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 14px);
   width: min(360px, calc(100vw - 32px));
   background: rgba(10, 14, 18, 0.96);
   backdrop-filter: blur(18px);
