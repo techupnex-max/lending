@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Основные SEO-теги для Яндекса и Google -->
+  <title>UPNEX — Разработка сайтов, Telegram-ботов и автоматизация бизнеса</title>
+  <meta name="description" content="Команда UPNEX: разработка продающих сайтов и лендингов (от 13 500 ₽), создание Telegram-ботов с ИИ и каталогом из Google Sheets (от 12 000 ₽), базы данных SQLite и интеграция CRM под ключ.">
+  <meta name="keywords" content="UPNEX, апнекс, разработка сайтов, создание сайтов под ключ, заказать лендинг, разработка телеграм ботов, создание тг ботов, чат-бот с ИИ, бот с каталогом Google Sheets, создание БД SQLite, интеграция CRM, автоматизация бизнеса, автоматизация заявок">
+  <meta name="author" content="UPNEX">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://upnextech.pro/">
+
+  <!-- Open Graph (красивое превью ссылки в Telegram, VK и мессенджерах) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UPNEX">
+  <meta property="og:title" content="UPNEX — Разработка сайтов, Telegram-ботов и автоматизация">
+  <meta property="og:description" content="Создаём продающие сайты от 13 500 ₽, умных Telegram-ботов от 12 000 ₽ и связки с Google Sheets, SQLite и CRM без лишней рутины.">
+  <meta property="og:url" content="https://upnextech.pro/">
+  <meta property="og:locale" content="ru_RU">
+
+  <!-- Карточка для Twitter / X и мессенджеров -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UPNEX — Разработка сайтов, Telegram-ботов и автоматизация">
+  <meta name="twitter:description" content="Сайты и лендинги, Telegram-боты с ИИ, интеграция Google Sheets и CRM под ключ.">
+
+  <!-- Иконка сайта во вкладке браузера и поиске (Favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23111214'/%3E%3Cpolygon points='18,32 36,23 36,64 58,76 58,94 18,72' fill='%23ffffff'/%3E%3Cpolygon points='50,33 84,13 84,79 66,89 66,44 50,53' fill='%23b6ff65'/%3E%3C/svg%3E">
+
+  <!-- Шрифты и стили -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Микроразметка Schema.org (JSON-LD) для поисковых систем -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "UPNEX",
+    "url": "https://upnextech.pro/",
+    "description": "Разработка сайтов, лендингов, Telegram-ботов с ИИ, баз данных SQLite и систем автоматизации бизнеса.",
+    "priceRange": "9000-45000 RUB",
+    "sameAs": [
+      "https://t.me/husq52"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Услуги разработки и автоматизации UPNEX",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Разработка одностраничного сайта (лендинга)"
+          },
+          "price": "13500",
+          "priceCurrency": "RUB"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Разработка Telegram-бота и автоматизация"
+          },
+          "price": "12000",
+          "priceCurrency": "RUB"
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Интеграция Google Sheets, БД SQLite и CRM"
+          },
+          "price": "9000",
+          "priceCurrency": "RUB"
+        }
+      ]
+    }
+  }
+  </script>
+  <!-- Мгновенная активация прелоадера до рендера (защита от мерцания и поддержка reduced-motion) -->
+  <script>
+    if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('intro-pending');
+    }
+  </script>
+</head>
+<body>
+<!-- =========================================================================
+     КИНЕМАТОГРАФИЧЕСКАЯ АНИМАЦИЯ ВХОДА (В СТИЛЕ WILDCATTER LA + THEQUAKE)
+     Настройки скорости и поведения — в самом верху файла script.js
+     ========================================================================= -->
+<div class="intro-loader" id="introLoader" data-intro-mode="full" aria-hidden="true">
+  <div class="intro-shutter intro-shutter--top">
+    <div class="intro-grid-bg"></div>
+  </div>
+  <div class="intro-shutter intro-shutter--bottom">
+    <div class="intro-grid-bg"></div>
+  </div>
+
+  <!-- Сейсмическая линия импульса (Canvas) + неоновый разлом -->
+  <canvas class="intro-quake-canvas" id="introQuakeCanvas"></canvas>
+  <div class="intro-seam-glow"></div>
+
+  <div class="intro-ui">
+    <div class="intro-bar intro-bar--top">
+      <div class="intro-meta">UPNEX <span>//</span> DIGITAL STUDIO</div>
+      <div class="intro-meta intro-meta--right">
+        <span class="ai-dot"></span>
+        <span>SYS.INIT // AI READY</span>
+      </div>
+    </div>
+
+    <div class="intro-center">
+      <div class="intro-counter-wrap">
+        <span class="intro-counter-ghost" id="introCounterGhost">00</span>
+        <span class="intro-counter" id="introCounter">00</span>
+        <span class="intro-counter-pct">%</span>
+      </div>
+
+      <div class="intro-brand-mask">
+        <div class="intro-brand">UPNEX<span>.</span></div>
+      </div>
+      <div class="intro-tagline-mask">
+        <div class="intro-tagline">WEB • AUTOMATION • GEMINI AI</div>
+      </div>
+    </div>
+
+    <div class="intro-bar intro-bar--bottom">
+      <div class="intro-status" id="introStatus">ЗАГРУЗКА ИНТЕРФЕЙСА...</div>
+      <div class="intro-progress-wrap">
+        <div class="intro-progress-track">
+          <div class="intro-progress-fill" id="introProgressFill"></div>
+        </div>
+        <button class="intro-skip" id="introSkip" type="button">Пропустить ↗</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Кастомный курсор (активируется только на ПК с мышью в script.js) -->
+<!-- Тонкая линия прогресса скролла в стиле Buzzworthy -->
+<div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+<!-- Кастомный курсор с контекстной меткой (активируется только на ПК с мышью) -->
+<div class="custom-cursor" aria-hidden="true">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"><span class="cursor-label" id="cursorLabel"></span></div>
+</div>
+
+<div id="app">
+  <header id="siteHeader">
+    <div class="container nav">
+      <a class="logo" href="#top">UPNEX<span>.</span></a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#services" data-roll>Услуги</a>
+        <a href="#process" data-roll>Процесс</a>
+        <a href="#cases" data-roll>Работы</a>
+        <a href="#prices" data-roll>Стоимость</a>
+        <a href="reviews.html" data-roll>Отзывы</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta magnetic tg-service-link" data-service="Обсуждение проекта" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить проект ↗</a>
+        <!-- Кнопка мобильного меню -->
+        <button class="nav-burger" id="navBurger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Выпадающее мобильное меню -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Мобильная навигация">
+      <div class="container mobile-menu-inner">
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a href="#cases">Работы</a>
+        <a href="#prices">Стоимость</a>
+        <a href="reviews.html">Отзывы</a>
+        <a class="btn btn-primary tg-service-link" data-service="Обсуждение проекта" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить проект ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <!-- Интерактивная 3D-сетка/орбита на Canvas (реагирует на курсор и скролл, как на Buzzworthy Services) -->
+      <canvas class="hero-orb-canvas" id="heroOrbCanvas" aria-hidden="true"></canvas>
+      <!-- Декоративные параллакс-слои в стиле Buzzworthy -->
+      <div class="hero-glow" data-parallax="0.18" aria-hidden="true"></div>
+      <div class="parallax-watermark hero-watermark" data-parallax="-0.14" aria-hidden="true">UPNEX // 01—08</div>
+
+      <div class="container">
+        <div class="eyebrow" data-reveal="up">Digital-партнёр вашего бизнеса</div>
+        <h1 data-text-reveal>Меньше рутины.<br>Больше <span>результата.</span></h1>
+
+        <!-- По-буквенный 3D-ротатор качеств (аналог Results-driven / Compelling / Functional на buzzworthystudio.com/services/) -->
+        <div class="bz-kinetic-bar" data-reveal="up" data-delay="140">
+          <span class="bz-kinetic-index" id="bzKineticIndex">01 / 05</span>
+          <span class="bz-kinetic-sep" aria-hidden="true">—</span>
+          <div class="bz-kinetic-rotator" id="bzKineticRotator" data-words="РЕЗУЛЬТАТИВНО|АВТОМАТИЗИРОВАНО|ФУНКЦИОНАЛЬНО|ТЕХНОЛОГИЧНО|МАСШТАБИРУЕМО" aria-live="polite">
+            <span class="bz-kinetic-fallback">РЕЗУЛЬТАТИВНО</span>
+          </div>
+        </div>
+        <p class="hero-copy" data-reveal="up" data-delay="180">Разрабатываем продающие сайты, умных Telegram-ботов и автоматизацию бизнес-процессов.</p>
+        <div class="hero-actions" data-reveal="up" data-delay="280">
+          <a class="btn btn-primary magnetic tg-service-link" data-service="Консультация по задаче" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить задачу <span>↗</span></a>
+          <a class="btn btn-ghost magnetic" href="#services">Что мы делаем</a>
+        </div>
+        <div class="hero-bottom" data-reveal="up" data-delay="360">
+          <span>Сайты / Автоматизация / Интеграции</span>
+          <span class="hero-index" data-parallax="0.06">01 — 08 / UPNEX</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Кинетическая лента (ускоряется и меняет направление от скролла — Buzzworthy Services style) -->
+    <div class="bz-marquee" data-marquee aria-hidden="true">
+      <div class="bz-marquee-track">
+        <span>САЙТЫ И ЛЕНДИНГИ</span><span class="bz-star">✦</span>
+        <span class="bz-neon">TELEGRAM-БОТЫ &amp; GEMINI AI</span><span class="bz-star">✦</span>
+        <span>ИНТЕГРАЦИИ CRM</span><span class="bz-star">✦</span>
+        <span>GOOGLE SHEETS &amp; SQLITE</span><span class="bz-star">✦</span>
+        <span>АВТОМАТИЗАЦИЯ 24/7</span><span class="bz-star">✦</span>
+        <span>САЙТЫ И ЛЕНДИНГИ</span><span class="bz-star">✦</span>
+        <span class="bz-neon">TELEGRAM-БОТЫ &amp; GEMINI AI</span><span class="bz-star">✦</span>
+        <span>ИНТЕГРАЦИИ CRM</span><span class="bz-star">✦</span>
+        <span>GOOGLE SHEETS &amp; SQLITE</span><span class="bz-star">✦</span>
+        <span>АВТОМАТИЗАЦИЯ 24/7</span><span class="bz-star">✦</span>
+      </div>
+    </div>
+
+    <section class="section section-light" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-reveal="up">01 / Направления</div>
+            <h2 data-text-reveal>Инструменты для роста бизнеса.</h2>
+          </div>
+          <p class="section-intro" data-reveal="up" data-delay="120">От упаковки продукта до автоматизации заявок и таблиц.</p>
+        </div>
+
+        <div class="services-grid bz-draw-top" data-stagger data-draw-line>
+          <article class="service" data-reveal="up" data-tilt data-cursor-text="GO ↗">
+            <div class="service-number">01 / WEB</div>
+            <h3>Сайты и лендинги</h3>
+            <p>Наглядно покажем продукт и доведём посетителя до заявки или покупки.</p>
+            <a class="service-link tg-service-link" data-service="Сайты и лендинги" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить сайт <span>↗</span></a>
+          </article>
+
+          <!-- AI-карточка с высоким неоновым акцентом (Gemini Ready) -->
+          <article class="service service--ai" data-reveal="up" data-cursor="ai" data-cursor-text="AI ✦" data-tilt>
+            <div class="service-ai-head">
+              <div class="service-number">02 / AI</div>
+              <span class="ai-neon-badge"><span class="ai-dot"></span>GEMINI READY</span>
+            </div>
+            <h3>Чат-боты и AI</h3>
+            <p>Отвечают клиентам, показывают каталог и собирают заказы 24/7 без менеджера.</p>
+            <a class="service-link tg-service-link" data-service="Чат-боты и AI" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить бота <span>↗</span></a>
+          </article>
+
+          <article class="service" data-reveal="up" data-tilt data-cursor-text="GO ↗">
+            <div class="service-number">03 / SYSTEMS</div>
+            <h3>Интеграции и CRM</h3>
+            <p>Связываем сайт, ботов, Google Sheets и CRM в единую систему без рутины.</p>
+            <a class="service-link tg-service-link" data-service="Интеграции и CRM" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить интеграцию <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark section-parallax-wrap">
+      <!-- Крупная декоративная надпись в стиле "attitude" с параллаксом -->
+      <div class="parallax-watermark dark-watermark" data-parallax="-0.12" aria-hidden="true">SYSTEM // ATTITUDE</div>
+
+      <div class="container">
+        <div class="statement">
+          <div>
+            <div class="eyebrow" data-reveal="up">02 / Подход</div>
+            <h2 data-text-reveal>Технологии под конкретную задачу.</h2>
+          </div>
+          <div class="statement-copy" data-scroll-scrub>Сначала находим, <strong>где бизнес теряет время и заявки</strong>, а затем проектируем простое и надёжное решение под ваш процесс.</div>
+        </div>
+        <div class="metrics" data-stagger>
+          <div class="metric" data-reveal="up">
+            <strong data-count="1" data-pad="2">01</strong>
+            <span>Анализ задачи</span>
+          </div>
+          <div class="metric" data-reveal="up">
+            <strong data-count="2" data-pad="2">02</strong>
+            <span>Сборка решения</span>
+          </div>
+          <div class="metric" data-reveal="up">
+            <strong data-count="3" data-pad="2">03</strong>
+            <span>Тест и запуск</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-reveal="up">03 / Как работаем</div>
+            <h2 data-text-reveal>От идеи до запуска.</h2>
+          </div>
+          <p class="section-intro" data-reveal="up" data-delay="120">Понятные этапы и фиксация сроков до начала разработки.</p>
+        </div>
+        <div class="steps-rail-wrap" id="stepsRailWrap"><div class="steps-rail-fill" id="stepsRailFill"></div></div>
+        <div class="steps" data-stagger id="stepsGrid">
+          <article class="step" data-reveal="up"><div class="step-no">01</div><h3>Знакомство</h3><p>Разбираем задачу и цели проекта.</p></article>
+          <article class="step" data-reveal="up"><div class="step-no">02</div><h3>План</h3><p>Фиксируем структуру, стек и сроки.</p></article>
+          <article class="step" data-reveal="up"><div class="step-no">03</div><h3>Разработка</h3><p>Собираем проект и показываем демо.</p></article>
+          <article class="step" data-reveal="up"><div class="step-no">04</div><h3>Запуск</h3><p>Тестируем, запускаем и передаём доступы.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted section-parallax-wrap" id="cases">
+      <div class="parallax-watermark light-watermark" data-parallax="0.1" aria-hidden="true">04 // WORKS</div>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-reveal="up">04 / Проекты</div>
+            <h2 data-text-reveal>Примеры решений.</h2>
+          </div>
+          <p class="section-intro" data-reveal="up" data-delay="120">Базовые форматы инструментов, которые мы внедряем бизнесу.</p>
+        </div>
+        <div class="work-grid" data-stagger data-skew>
+          <article class="work-card" data-reveal="up" data-tilt data-cursor-text="VIEW">
+            <div class="work-top"><span>WEB / 01</span><span>Кейс</span></div>
+            <div class="work-visual"></div>
+            <div><h3>Сайт для бизнеса</h3><p>Структура, каталог, заявки</p></div>
+          </article>
+
+          <!-- AI-кейс с неоновым акцентом -->
+          <article class="work-card work-card--ai" data-reveal="up" data-cursor="ai" data-cursor-text="AI ✦" data-tilt>
+            <div class="work-top"><span>AI / 02</span><span class="work-ai-tag">GEMINI AI</span></div>
+            <div class="work-visual work-visual--ai"></div>
+            <div><h3>AI-консультант</h3><p>Ответы, подбор, сбор заявок</p></div>
+          </article>
+
+          <article class="work-card" data-reveal="up" data-tilt data-cursor-text="VIEW">
+            <div class="work-top"><span>CRM / 03</span><span>Кейс</span></div>
+            <div class="work-visual"></div>
+            <div><h3>Система заявок</h3><p>Интеграции и учёт в таблицах</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="prices">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-reveal="up">05 / Стоимость</div>
+            <h2 data-text-reveal>Понятный старт.</h2>
+          </div>
+          <p class="section-intro" data-reveal="up" data-delay="120">Базовые пакеты. Точную смету фиксируем после короткого обсуждения.</p>
+        </div>
+        <div class="pricing-grid" data-stagger>
+          <article class="price-card" data-reveal="up" data-tilt>
+            <div class="price-label">01 / Web</div>
+            <h3>Лендинг</h3>
+            <p class="price-desc">Одностраничный сайт для презентации услуги или продукта.</p>
+            <div class="price">от <span data-count="13500" data-format="space">13 500</span> ₽</div>
+            <ul>
+              <li>Структура и дизайн</li>
+              <li>Адаптив под смартфоны</li>
+              <li>Заявки в Telegram</li>
+            </ul>
+            <a class="btn btn-ghost btn-light-card magnetic tg-service-link" data-service="Лендинг (от 13 500 ₽)" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Выбрать пакет ↗</a>
+          </article>
+
+          <article class="price-card featured" data-reveal="up" data-tilt>
+            <div class="price-label">02 / Automation</div>
+            <h3>Автоматизация</h3>
+            <p class="price-desc">Telegram-бот или связка сервисов под ваш процесс.</p>
+            <div class="price">от <span data-count="12000" data-format="space">12 000</span> ₽</div>
+            <ul>
+              <li>Логика и база данных</li>
+              <li>Интеграция с таблицами</li>
+              <li>Тестирование и запуск</li>
+            </ul>
+            <a class="btn btn-primary magnetic tg-service-link" data-service="Автоматизация (от 12 000 ₽)" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Выбрать пакет ↗</a>
+          </article>
+
+          <article class="price-card" data-reveal="up" data-tilt>
+            <div class="price-label">03 / Custom</div>
+            <h3>Комплексный</h3>
+            <p class="price-desc">Сайт, бот, БД и CRM в единой архитектуре.</p>
+            <div class="price">По задаче</div>
+            <ul>
+              <li>Индивидуальная разработка</li>
+              <li>Связка всех сервисов</li>
+              <li>Сопровождение на старте</li>
+            </ul>
+            <a class="btn btn-ghost btn-light-card magnetic tg-service-link" data-service="Комплексное решение" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить проект ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light section-faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-reveal="up">06 / FAQ</div>
+            <h2 data-text-reveal>Частые вопросы.</h2>
+          </div>
+        </div>
+        <div class="faq-list" data-stagger>
+          <div class="faq-item" data-reveal="up">
+            <button class="faq-q" type="button" aria-expanded="false"><span>Сколько занимает разработка?</span><span>＋</span></button>
+            <div class="faq-a-wrap">
+              <div class="faq-a">Лендинг или базовый бот — от 2 до 5 дней. Точный срок называем до старта работ.</div>
+            </div>
+          </div>
+          <div class="faq-item" data-reveal="up">
+            <button class="faq-q" type="button" aria-expanded="false"><span>Можно ли доработать существующий проект?</span><span>＋</span></button>
+            <div class="faq-a-wrap">
+              <div class="faq-a">Да. Обновим дизайн сайта, подключим базу данных SQLite, Google Sheets или CRM к вашему боту.</div>
+            </div>
+          </div>
+          <div class="faq-item" data-reveal="up">
+            <button class="faq-q" type="button" aria-expanded="false"><span>Помогаете после запуска?</span><span>＋</span></button>
+            <div class="faq-a-wrap">
+              <div class="faq-a">Да. Передаём все исходники, помогаем с размещением на хостинге и остаёмся на связи.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-layout">
+        <div data-reveal="up">
+          <div class="kicker">07 / Следующий шаг</div>
+          <h2 data-text-reveal>Обсудим вашу задачу?</h2>
+          <p class="contact-copy">Заполните короткую форму — мы сразу получим данные в Telegram и предложим решение со сроками.<br></p>
+          <p class="contact-copy">Ну а если у вас не грузит Telegram</p>
+          <p class="contact-copy">@aquatic_vpn_bot лучшее решение для вас!</p>
+        </div>
+        <form class="form" id="leadForm" data-reveal="up" data-delay="140">
+          <label for="name">Как к вам обращаться</label>
+          <input id="name" name="name" placeholder="Ваше имя" required>
+          <label for="contactWay">Телефон или мессенджер</label>
+          <input id="contactWay" name="contact" placeholder="@username или +7..." required>
+          <label for="task">Что нужно сделать?</label>
+          <textarea id="task" name="task" placeholder="Коротко о вашей задаче" required></textarea>
+          <button class="btn magnetic" type="submit">Отправить в Telegram ↗</button>
+          <div class="form-note">При нажатии откроется диалог с @husq52. Отправляя заявку, вы соглашаетесь с <a href="upnex_publicofert.html" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Публичной офертой</a> и <a href="upnex_politikaconf.html" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Политикой конфиденциальности</a>.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <a class="logo" href="#top">UPNEX<span>.</span></a>
+      <div class="footer-meta">© 2026 UPNEX. Все права защищены.</div>
+      <div class="footer-links">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Стоимость</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="upnex_publicofert.html" target="_blank" rel="noopener noreferrer">Публичная оферта</a>
+        <a href="upnex_politikaconf.html" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a>
+        <a href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Telegram: @husq52</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- =========================================================================
+     ЗАГОТОВКА ВИДЖЕТА AI-ЧАТА (GEMINI API — ПОДКЛЮЧЕНИЕ ПОЗЖЕ)
+     Логика отправки отключена, работает только открытие/закрытие панели.
+     ========================================================================= -->
+<div class="ai-widget" id="aiWidget" data-cursor="ai">
+  <!-- Панель чата -->
+  <aside class="ai-chat-panel" id="aiChatPanel" aria-label="AI-ассистент UPNEX" aria-hidden="true">
+    <div class="ai-chat-header">
+      <div class="ai-chat-title">
+        <span class="ai-status-dot"></span>
+        <div>
+          <strong>UPNEX AI</strong>
+          <span>Powered by Gemini • Soon</span>
+        </div>
+      </div>
+      <button class="ai-chat-close" id="aiChatClose" type="button" aria-label="Закрыть AI-чат">✕</button>
+    </div>
+
+    <!-- Область сообщений: сюда позже будут рендериться ответы Gemini -->
+    <div class="ai-chat-body" id="aiChatMessages">
+      <div class="ai-msg ai-msg--bot">
+        Привет! Здесь скоро заработает AI-консультант на базе <strong>Gemini</strong>. Он поможет оценить сроки, подобрать формат сайта или Telegram-бота и сразу собрать бриф.
+      </div>
+      <!-- Плейсхолдер быстрых промптов -->
+      <div class="ai-quick-prompts" aria-label="Примеры вопросов">
+        <span class="ai-chip">Сколько стоит бот?</span>
+        <span class="ai-chip">Нужен лендинг</span>
+        <span class="ai-chip">Интеграция с CRM</span>
+      </div>
+    </div>
+
+    <!-- Поле ввода (готово к привязке обработчика Gemini API) -->
+    <form class="ai-chat-input-bar" id="aiChatForm" autocomplete="off">
+      <input type="text" id="aiChatInput" placeholder="Задайте вопрос AI (скоро доступно)..." disabled>
+      <button type="submit" class="ai-send-btn" aria-label="Отправить" disabled>↗</button>
+    </form>
+  </aside>
+
+  <!-- Плавающая неоновая кнопка открытия чата -->
+  <button class="ai-fab magnetic" id="aiChatToggle" type="button" aria-label="Открыть AI-ассистент" aria-expanded="false" aria-controls="aiChatPanel">
+    <span class="ai-fab-ring" aria-hidden="true"></span>
+    <span class="ai-fab-icon" aria-hidden="true">✦</span>
+    <span class="ai-fab-label">AI</span>
+  </button>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
