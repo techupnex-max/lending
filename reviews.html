@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Отзывы клиентов — UPNEX</title>
+  <meta name="description" content="Отзывы клиентов цифровой студии UPNEX о разработке сайтов, Telegram-ботов с ИИ, баз данных и интеграции CRM.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://upnextech.pro/reviews.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UPNEX">
+  <meta property="og:title" content="Отзывы клиентов — UPNEX">
+  <meta property="og:description" content="Что говорят клиенты о запуске сайтов, ботов и автоматизации с UPNEX.">
+  <meta property="og:url" content="https://upnextech.pro/reviews.html">
+  <meta property="og:locale" content="ru_RU">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23111214'/%3E%3Cpolygon points='18,32 36,23 36,64 58,76 58,94 18,72' fill='%23ffffff'/%3E%3Cpolygon points='50,33 84,13 84,79 66,89 66,44 50,53' fill='%23b6ff65'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Мгновенная активация прелоадера до рендера (защита от мерцания и поддержка reduced-motion) -->
+  <script>
+    if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('intro-pending');
+    }
+  </script>
+</head>
+<body>
+<!-- =========================================================================
+     БЫСТРЫЙ ВХОД НА ВНУТРЕННЮЮ СТРАНИЦУ (ТЕКТОНИЧЕСКИЙ ПЕРЕХОД)
+     ========================================================================= -->
+<div class="intro-loader intro-loader--fast" id="introLoader" data-intro-mode="fast" aria-hidden="true">
+  <div class="intro-shutter intro-shutter--top">
+    <div class="intro-grid-bg"></div>
+  </div>
+  <div class="intro-shutter intro-shutter--bottom">
+    <div class="intro-grid-bg"></div>
+  </div>
+
+  <canvas class="intro-quake-canvas" id="introQuakeCanvas"></canvas>
+  <div class="intro-seam-glow"></div>
+
+  <div class="intro-ui">
+    <div class="intro-bar intro-bar--top">
+      <div class="intro-meta">UPNEX <span>//</span> 08 REVIEWS</div>
+      <div class="intro-meta intro-meta--right">
+        <span class="ai-dot"></span>
+        <span>CLIENT FEEDBACK</span>
+      </div>
+    </div>
+
+    <div class="intro-center">
+      <div class="intro-brand-mask">
+        <div class="intro-brand">ОТЗЫВЫ<span>.</span></div>
+      </div>
+    </div>
+
+    <div class="intro-bar intro-bar--bottom">
+      <div class="intro-status" id="introStatus">ОТКРЫТИЕ РАЗДЕЛА...</div>
+      <div class="intro-progress-wrap">
+        <div class="intro-progress-track">
+          <div class="intro-progress-fill" id="introProgressFill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Кастомный курсор -->
+<!-- Тонкая линия прогресса скролла в стиле Buzzworthy -->
+<div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+<!-- Кастомный курсор с контекстной меткой (активируется только на ПК с мышью) -->
+<div class="custom-cursor" aria-hidden="true">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"><span class="cursor-label" id="cursorLabel"></span></div>
+</div>
+
+<div id="app">
+  <header id="siteHeader">
+    <div class="container nav">
+      <a class="logo" href="index.html">UPNEX<span>.</span></a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="index.html#services" data-roll>Услуги</a>
+        <a href="index.html#process" data-roll>Процесс</a>
+        <a href="index.html#cases" data-roll>Работы</a>
+        <a href="index.html#prices" data-roll>Стоимость</a>
+        <a href="reviews.html" class="is-active" aria-current="page" data-roll>Отзывы</a>
+      </nav>
+      <div class="nav-right">
+        <a class="nav-cta magnetic tg-service-link" data-service="Обсуждение проекта" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить проект ↗</a>
+        <button class="nav-burger" id="navBurger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Мобильная навигация">
+      <div class="container mobile-menu-inner">
+        <a href="index.html#services">Услуги</a>
+        <a href="index.html#process">Процесс</a>
+        <a href="index.html#cases">Работы</a>
+        <a href="index.html#prices">Стоимость</a>
+        <a href="reviews.html" class="is-active">Отзывы</a>
+        <a class="btn btn-primary tg-service-link" data-service="Обсуждение проекта" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить проект ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Шапка страницы отзывов -->
+    <section class="hero hero--subpage">
+      <canvas class="hero-orb-canvas" id="heroOrbCanvas" aria-hidden="true"></canvas>
+      <div class="hero-glow" data-parallax="0.16" aria-hidden="true"></div>
+      <div class="parallax-watermark hero-watermark" data-parallax="-0.12" aria-hidden="true">08 // REVIEWS</div>
+
+      <div class="container">
+        <a class="back-link" href="index.html" data-reveal="up">← На главную</a>
+        <div class="eyebrow" data-reveal="up" data-delay="60">08 / Отзывы</div>
+        <h1 data-text-reveal>Что говорят <span>клиенты.</span></h1>
+        <p class="hero-copy" data-reveal="up" data-delay="180">Обратная связь после запуска сайтов, Telegram-ботов с ИИ и систем автоматизации.</p>
+
+        <!-- Счётчики (поменяйте data-count и текст на ваши реальные цифры) -->
+        <div class="metrics reviews-metrics" data-stagger>
+          <div class="metric" data-reveal="up">
+            <strong><span data-count="100">100</span>%</strong>
+            <span>Запуски в оговорённый срок</span>
+          </div>
+          <div class="metric" data-reveal="up">
+            <strong><span data-count="2">2</span>–<span data-count="5">5</span> дн.</strong>
+            <span>Средний срок базового проекта</span>
+          </div>
+          <div class="metric" data-reveal="up">
+            <strong>24/7</strong>
+            <span>Работа ботов и автоматизаций</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Сетка карточек отзывов (статичные заготовки без БД) -->
+    <section class="section section-light" id="reviews-list">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-reveal="up">08 / Отзывы — Что говорят клиенты</div>
+            <h2 data-text-reveal>Опыт работы с UPNEX.</h2>
+          </div>
+          <p class="section-intro" data-reveal="up" data-delay="120">Здесь собраны отзывы заказчиков по направлениям Web, AI-боты и CRM-интеграции.</p>
+        </div>
+
+        <div class="reviews-grid" data-stagger data-skew>
+
+          <!-- ===============================================================
+               ШАБЛОН ДЛЯ РЕАЛЬНОГО ОТЗЫВА (раскомментируйте, когда появятся отзывы):
+               Варианты классов карточки:
+                 review-card        — светлая карточка
+                 review-card review-card--dark — тёмная карточка
+                 review-card review-card--ai   — карточка с неоновым акцентом AI
+
+          <article class="review-card" data-reveal="up" data-tilt>
+            <div class="review-top">
+              <span class="review-tag">WEB / Лендинг</span>
+              <span class="review-stars" aria-label="Оценка 5 из 5">★★★★★</span>
+            </div>
+            <blockquote class="review-text">
+              «Текст реального отзыва клиента.»
+            </blockquote>
+            <div class="review-author">
+              <div class="review-avatar" aria-hidden="true">АИ</div>
+              <div>
+                <div class="review-name">Имя Фамилия</div>
+                <div class="review-company">Должность, Компания</div>
+              </div>
+            </div>
+          </article>
+               =============================================================== -->
+
+          <!-- Приглашение оставить отзыв -->
+          <article class="review-card review-card--placeholder" data-reveal="up">
+            <div class="review-top">
+              <span class="review-tag">НОВЫЙ ОТЗЫВ</span>
+              <span class="review-stars">＋</span>
+            </div>
+            <blockquote class="review-text">
+              Уже работали с UPNEX? Будем рады короткой обратной связи — ваш отзыв появится в этом разделе.
+            </blockquote>
+            <div class="review-cta-wrap">
+              <a class="btn btn-ghost btn-light-card magnetic tg-service-link" data-service="Оставить отзыв о работе UPNEX" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Написать отзыв в Telegram ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Призыв к действию в фирменном лаймовом блоке -->
+    <section class="contact">
+      <div class="container reviews-cta-banner">
+        <div data-reveal="up">
+          <div class="kicker">Следующий шаг</div>
+          <h2 data-text-reveal>Готовы обсудить ваш проект?</h2>
+          <p class="contact-copy">Напишите в Telegram — разберём задачу, предложим решение и назовём точные сроки.</p>
+        </div>
+        <div class="reviews-cta-actions" data-reveal="up" data-delay="140">
+          <a class="btn btn-dark magnetic tg-service-link" data-service="Обсуждение проекта (со страницы отзывов)" href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Обсудить задачу в Telegram ↗</a>
+          <a class="btn btn-outline-dark magnetic" href="index.html#prices">Посмотреть цены</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <a class="logo" href="index.html">UPNEX<span>.</span></a>
+      <div class="footer-meta">© 2026 UPNEX. Все права защищены.</div>
+      <div class="footer-links">
+        <a href="index.html#services">Услуги</a>
+        <a href="index.html#prices">Стоимость</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="upnex_publicofert.html" target="_blank" rel="noopener noreferrer">Публичная оферта</a>
+        <a href="upnex_politikaconf.html" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a>
+        <a href="https://t.me/husq52" target="_blank" rel="noopener noreferrer">Telegram: @husq52</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ЗАГОТОВКА ВИДЖЕТА AI-ЧАТА (GEMINI API) -->
+<div class="ai-widget" id="aiWidget" data-cursor="ai">
+  <aside class="ai-chat-panel" id="aiChatPanel" aria-label="AI-ассистент UPNEX" aria-hidden="true">
+    <div class="ai-chat-header">
+      <div class="ai-chat-title">
+        <span class="ai-status-dot"></span>
+        <div>
+          <strong>UPNEX AI</strong>
+          <span>Powered by Gemini • Soon</span>
+        </div>
+      </div>
+      <button class="ai-chat-close" id="aiChatClose" type="button" aria-label="Закрыть AI-чат">✕</button>
+    </div>
+    <div class="ai-chat-body" id="aiChatMessages">
+      <div class="ai-msg ai-msg--bot">
+        Привет! Здесь скоро заработает AI-консультант на базе <strong>Gemini</strong>. Он поможет подобрать решение под ваш бизнес.
+      </div>
+      <div class="ai-quick-prompts" aria-label="Примеры вопросов">
+        <span class="ai-chip">Сколько стоит бот?</span>
+        <span class="ai-chip">Нужен лендинг</span>
+        <span class="ai-chip">Интеграция с CRM</span>
+      </div>
+    </div>
+    <form class="ai-chat-input-bar" id="aiChatForm" autocomplete="off">
+      <input type="text" id="aiChatInput" placeholder="Задайте вопрос AI (скоро доступно)..." disabled>
+      <button type="submit" class="ai-send-btn" aria-label="Отправить" disabled>↗</button>
+    </form>
+  </aside>
+
+  <button class="ai-fab magnetic" id="aiChatToggle" type="button" aria-label="Открыть AI-ассистент" aria-expanded="false" aria-controls="aiChatPanel">
+    <span class="ai-fab-ring" aria-hidden="true"></span>
+    <span class="ai-fab-icon" aria-hidden="true">✦</span>
+    <span class="ai-fab-label">AI</span>
+  </button>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
