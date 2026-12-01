@@ -247,11 +247,13 @@
       burger.setAttribute("aria-expanded", String(isOpen));
     });
 
-    mobileMenu.querySelectorAll("a").forEach(function (link) {
+  mobileMenu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
-        mobileMenu.classList.remove("is-open");
-        burger.classList.remove("is-open");
-        burger.setAttribute("aria-expanded", "false");
+        setTimeout(function () {
+          mobileMenu.classList.remove("is-open");
+          burger.classList.remove("is-open");
+          burger.setAttribute("aria-expanded", "false");
+        }, 120);
       });
     });
   }
