@@ -1775,15 +1775,16 @@ footer {
   .reviews-grid {
     grid-template-columns: 1fr;
   }
-  .service {
+ .service {
     min-height: 210px;
     padding: 24px 0;
   }
-  .service--ai {
+  .service--ai,
+  .service + .service--ai {
     padding: 26px 22px;
-    margin: 10px 0;
+    margin: 0;
   }
-  .service + .service {
+  .service + .service:not(.service--ai) {
     border-left: 0;
     padding-left: 0;
   }
