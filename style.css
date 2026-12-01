@@ -519,6 +519,8 @@ h2 {
 .services-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-top: 24px;
   border-top: 1px solid #cfd0ca;
 }
 
@@ -532,14 +534,13 @@ h2 {
   transition: transform 0.45s var(--ease-expo), background-color 0.35s, border-color 0.35s, box-shadow 0.4s;
 }
 
-.service:first-child {
+.service:first-child:not(.service--ai) {
   padding-left: 0;
 }
 
-.service + .service {
+.service + .service:not(.service--ai) {
   border-left: 1px solid #cfd0ca;
 }
-
 .service:hover {
   transform: translateY(-6px);
   background-color: rgba(255, 255, 255, 0.72);
